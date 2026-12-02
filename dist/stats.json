@@ -1,0 +1,28 @@
+{
+  "country": "VN",
+  "source": "APNIC delegated-apnic-extended-latest",
+  "source_date": "2026-12-02",
+  "generated_at": "2026-12-02T12:51:37Z",
+  "ipv4_cidrs": 1262,
+  "ipv4_addresses": 16501248,
+  "ipv6_cidrs": 952,
+  "ipv6_slash48s": 27722280,
+  "asns": 1052,
+  "asns_named": 1052,
+  "skipped_rows": 0,
+  "sha256": {
+    "vn-ipv4.txt": "470039eb6d9678f459d928e19b3d773c765fc33f65d3337fb5fac69fa2c8f3e9",
+    "vn-ipv6.txt": "f67d0d225ab3e23f7d314045a3911b19b284e27e4e57f0684b9b04dcb24970df",
+    "vn-all.txt": "ec2e81f7511692e69bde1d427f0c080ac508e6290ad858a51eb7595e14b42a05",
+    "vn-nginx-geo.conf": "fffb515c3f490cc073eb048df38dadf3198f7b3c73e409d0b2cdf214a1abdd60",
+    "vn-nginx-allow.conf": "1629915a88b6f22df4a113c4fa52a8c94ba1899d6f44fce0a363704402928767",
+    "vn-nginx-deny.conf": "1f91b4620f1e1c03bb13e415cacc5c5a187e8a643ba566270cdcc3efbdfd95b0",
+    "vn-ipset.txt": "e9a5cdd1399fbeb4be8b5d95520f4fd70d7a683479805030e31d860e1fc2f88e",
+    "vn-nftables.nft": "ebbf6d46500ce29c46b7f1568ba8633e31a80fac5d2fcd2ea024f2d6c2bf13eb",
+    "vn-cloudflare-list.json": "88111f26ed592ede940d5fd326e18a51f3817f1757227a1512d203ffd8a9791f",
+    "vn-aws-waf-ipv4.json": "ab086a947e05e3417e7492ed50f88f377d2924f17c83c79885d2c12b08eba162",
+    "vn-aws-waf-ipv6.json": "81a91cd46c583f4f161fa53bbe32a73932fdd141abd8ca6dbc4dfd008498eeb9",
+    "vn-windows-firewall.ps1": "e0f0efc599a7949764e54aa90978c84ed7988fb729a7114fe5db7969c5db4ba1",
+    "vn-asn.csv": "235fbdff7d56ad02e22a0b8e9b8268daab2cfc68601e8e07f4d67697f79a6a03"
+  }
+}

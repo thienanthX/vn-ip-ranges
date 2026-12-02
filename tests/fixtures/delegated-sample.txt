@@ -1,0 +1,23 @@
+2|apnic|20261201|16|19830613|20261130|+1000
+# comment line
+apnic|*|asn|*|5|summary
+apnic|*|ipv4|*|9|summary
+apnic|*|ipv6|*|3|summary
+apnic|VN|ipv4|10.0.0.0|256|20100101|allocated|A1
+apnic|VN|ipv4|10.0.1.0|256|20100102|assigned|A2
+apnic|VN|ipv4|10.0.4.0|768|20110101|allocated|A3
+apnic|JP|ipv4|10.1.0.0|256|20100101|allocated|B1
+apnic|VN|ipv4|10.2.0.0|256|20100101|reserved|
+apnic||ipv4|10.3.0.0|256||available|
+apnic|VN|ipv4|not-an-ip|256|20100101|allocated|X1
+apnic|VN|ipv4|10.8.0.0|abc|20100101|allocated|X2
+apnic|VN|ipv4|10.9.0.0
+garbage without pipes
+apnic|VN|ipv6|2001:db8::|32|20120101|allocated|A1
+apnic|VN|ipv6|2001:db9::|32|20120102|assigned|A2
+apnic|KR|ipv6|2001:dba::|32|20120101|allocated|C1
+apnic|VN|asn|64512|1|20100101|allocated|A1
+apnic|VN|asn|64520|2|20100105|assigned|A2
+apnic|SG|asn|64600|1|20100101|allocated|D1
+apnic|VN|asn|64700|1||reserved|
+apnic|VN|asn|xyz|1|20100101|allocated|X3

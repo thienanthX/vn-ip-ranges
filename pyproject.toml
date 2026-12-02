@@ -1,0 +1,10 @@
+[project]
+name = "vn-ip-ranges"
+version = "1.0.0"
+description = "Daily Vietnam IP address ranges from APNIC, in formats for firewalls, web servers and WAFs."
+license = { text = "MIT" }
+requires-python = ">=3.9"
+
+[tool.pytest.ini_options]
+pythonpath = ["."]
+testpaths = ["tests"]
