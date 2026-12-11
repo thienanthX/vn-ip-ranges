@@ -879,6 +879,7 @@ add vn4 138.252.244.0/23 -exist
 add vn4 141.229.46.0/23 -exist
 add vn4 141.229.74.0/23 -exist
 add vn4 141.229.100.0/23 -exist
+add vn4 141.229.184.0/23 -exist
 add vn4 144.48.20.0/22 -exist
 add vn4 144.48.24.0/22 -exist
 add vn4 144.79.12.0/22 -exist
@@ -1278,6 +1279,7 @@ add vn6 2001:df0:66::/48 -exist
 add vn6 2001:df0:221::/48 -exist
 add vn6 2001:df0:29c::/48 -exist
 add vn6 2001:df0:2e8::/48 -exist
+add vn6 2001:df0:7e0::/48 -exist
 add vn6 2001:df0:1380::/48 -exist
 add vn6 2001:df0:17c0::/48 -exist
 add vn6 2001:df0:1a40::/48 -exist
