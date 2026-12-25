@@ -5124,6 +5124,14 @@
   "comment": "VN"
  },
  {
+  "ip": "2001:df0:ea0::/48",
+  "comment": "VN"
+ },
+ {
+  "ip": "2001:df0:ee0::/48",
+  "comment": "VN"
+ },
+ {
   "ip": "2001:df0:1380::/48",
   "comment": "VN"
  },
