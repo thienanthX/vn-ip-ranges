@@ -1,14 +1,14 @@
 {
   "country": "VN",
   "source": "APNIC delegated-apnic-extended-latest",
-  "source_date": "2026-12-25",
-  "generated_at": "2026-12-25T10:25:13Z",
+  "source_date": "2026-12-26",
+  "generated_at": "2026-12-26T09:51:32Z",
   "ipv4_cidrs": 1265,
   "ipv4_addresses": 16502784,
   "ipv6_cidrs": 956,
   "ipv6_slash48s": 27722284,
   "asns": 1055,
-  "asns_named": 1053,
+  "asns_named": 1055,
   "skipped_rows": 0,
   "sha256": {
     "vn-ipv4.txt": "e7507de94c06e7d4df1fb555e9fffe21faf97e43b8db023c5b748f2c70c30eec",
@@ -23,6 +23,6 @@
     "vn-aws-waf-ipv4.json": "69423bdbb4f25f8c18fb5146c0206615af2b53f51e71633403d32ba4acf6d6dc",
     "vn-aws-waf-ipv6.json": "73025e298db563996c71976db61f2c027a00eac9f6eaa1655cee4a391db7f354",
     "vn-windows-firewall.ps1": "36d6684b2ae445c19109009346ad1eb2ce5921d31cf728c5dd2e8168ea5634aa",
-    "vn-asn.csv": "599954433b1b110dbf3ca76a1c290d974b2c0f982bb79077c6fa6245f0f2f4cf"
+    "vn-asn.csv": "4dc4d7a599620321cd7dcf93f544f93d15a33c77250698760ea9f2ba60501f1a"
   }
 }
